@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Krishna Priya's Project</title>
+    <style>
+        body {
+            background-color: lightpink;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        h2 {
+            color: darkblue;
+        }
+        button {
+            display: block;
+            margin: 15px auto;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h2 id="mainHeading">KrishnaPriya's Project</h2>
+
+    <button onclick="greet()">Click this button to see a greeting</button>
+    <button onclick="changeHeadingColor()">Click this button to change heading color</button>
+    <button onclick="changeBackgroundColor()">Click this button to change background color</button>
+
+    <script>
+        function greet() {
+            alert("Hello Krishna Priya! Have a great day!");
+        }
+
+        function changeHeadingColor() {
+            document.getElementById("mainHeading").style.color =
+                "#" + Math.floor(Math.random() * 16777215).toString(16);
+        }
+
+        function changeBackgroundColor() {
+            document.body.style.backgroundColor =
+                "#" + Math.floor(Math.random() * 16777215).toString(16);
+        }
+    </script>
+</body>
+</html>

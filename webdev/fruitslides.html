@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fruits Array with Loop</title>
+</head>
+<body style="background-image: url(https://image.slidesdocs.com/responsive-images/background/watercolor-strawberry-simple-fruit-food-green-powerpoint-background_8dba24de65__960_540.jpg);">
+  <h2>Fruits List</h2>
+  <ul id="fruitList"></ul>
+
+  <script>
+    
+    let fruits = ["Apple", "Banana", "Orange", "Mango"];
+
+    let list = document.getElementById("fruitList");
+    for (let i = 0; i < fruits.length; i++) {
+      let li = document.createElement("li");
+      li.innerText = fruits[i];
+      list.appendChild(li);
+    }
+  </script>
+</body>
+</html>

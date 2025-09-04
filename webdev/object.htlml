@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JS Object Example</title>
+</head>
+<body>
+  <h2>JavaScript Object</h2>
+  <p id="info"></p>
+
+  <script>
+    let person = {
+      name: "Arya",
+      age: 21,
+      course: "Web Development"
+    };
+
+    let output = "Name: " + person.name + "<br>" +
+                 "Age: " + person.age + "<br>" +
+                 "Course: " + person.course;
+
+    document.getElementById("info").innerHTML = output;
+  </script>
+</body>
+</html>

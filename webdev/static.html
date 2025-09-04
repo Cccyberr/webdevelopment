@@ -1,0 +1,36 @@
+<!-- dom -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM Manipulation Example</title>
+</head>
+<body style="background-image: url(https://static.vecteezy.com/system/resources/previews/009/925/006/original/cute-purple-aesthetic-abstract-minimal-background-perfect-for-wallpaper-backdrop-postcard-background-vector.jpg);">
+  <center><h2 id="heading">HELLOOOOOOOOOOOOOOOOOO!!</h2>
+
+  <button onclick="changeText()">Change Text</button>
+  <button onclick="changeColor()">Change Color</button>
+  <button onclick="addMessage()">Add Message</button>
+</center>
+  <div id="output"></div>
+
+  <script>
+    // Change the text of the heading
+    function changeText() {
+      document.getElementById("heading").innerText = "Hello, KP!";
+    }
+
+    // Change the color of the heading
+    function changeColor() {
+      document.getElementById("heading").style.color = "purple";
+    }
+
+    // Add a new message to the page
+    function addMessage() {
+      let newPara = document.createElement("p");
+      newPara.innerText = "This message was added with JavaScript.";
+      document.getElementById("output").appendChild(newPara);
+    }
+  </script>
+</body>
+</html>

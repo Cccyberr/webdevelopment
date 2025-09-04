@@ -1,0 +1,71 @@
+~~> What is a Loop?
+       A loop is used to repeat a block of code multiple times.
+   ~~>Types of Loops in JavaScript:
+
+     1, for loop  :  Used when the condition is checked before each loop.
+
+                      for (let i = 1; i <= 5; i++) {
+                      console.log(i);
+                            }
+
+     2, while loop : Used when the condition is checked before each loop.
+
+                      let i = 1;
+                      while (i <= 5) {
+                      console.log(i);
+                      i++;
+                      }
+                    
+     3, do...while loop : Executes the code block at least once, and then 
+                          repeats while condition is true.
+
+                    let i = 1;
+                    do {
+                      console.log(i);
+                      i++;
+                    } while (i <= 5);
+
+
+  ---------------------- ARRAY --------------------------
+   
+   ~~> What is an Array?
+       An array is a collection of items stored in a single variable.
+
+           eg: let fruits = ["Apple", "Banana", "Orange"];
+                 console.log(fruits[0]);  // Apple
+
+--->Looping Through Arrays :
+
+      let fruits = ["Apple", "Banana", "Orange"];
+          for (let i = 0; i < fruits.length; i++) {
+           console.log(fruits[i]);
+          }
+
+     -->Array Methods :
+      push()   ------------> 	Add item to end of array
+      pop()    ------------>    Remove item from end of array
+      length   ------------>    Get the number of items
+      forEach()  ---------->    Runs a function for each item in the array
+
+      -------------------DOM Manipulation--------------------
+      
+      ~~> What is DOM?
+          The Document Object Model (DOM) represents your web page as a tree of objects
+      
+      ~~> Why DOM Manipulation?
+          * Change content (innerText, innerHTML)
+          * Change style (style)
+          * Add or remove elements (appendChild, remove)
+          * React to events (like clicks)
+
+      ~~~>  Common DOM Methods :
+
+      Method                                                    Use
+  ____________________________________________________________________________________
+* getElementById()              -                    Select element by ID
+* getElementsByClassName()      -                    Select all elements with a class
+* querySelector()               -                    Select first matching element (CSS style)
+* createElement()               -                    Create new HTML element
+* appendChild()                 -                    Add element inside another element
+* removeChild()                 -                    Remove an element
+* innerText / innerHTML         -                    Get/set text or HTML inside an element

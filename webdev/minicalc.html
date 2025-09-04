@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini Calculator</title>
+</head>
+<body>
+
+  <h2>Enter Two Numbers</h2>
+  <input type="number" id="num1">
+  <input type="number" id="num2">
+  <button onclick="addNumbers()">Add</button>
+  <p id="result"></p>
+
+  <script>
+    function addNumbers() {
+      let a = parseFloat(document.getElementById("num1").value);
+      let b = parseFloat(document.getElementById("num2").value);
+      let sum = a + b;
+      document.getElementById("result").innerText = "Sum = " + sum;
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!-- comparison and logical ooperators -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Comparison and Logical Operators</title>
+</head>
+<body>
+  <h2>Check Your Age Eligibility</h2>
+
+  <label for="age">Enter your age:</label>
+  <input type="number" id="age"><br><br>
+
+  <button onclick="checkEligibility()">Check</button>
+
+  <p id="result"></p>
+
+  <script>
+    function checkEligibility() {
+      let age = parseInt(document.getElementById("age").value);
+      let result = "";
+
+      // Using comparison and logical operators
+      if (age >= 18 && age <= 60) {
+        result = "You are eligible.";
+      } else if (age < 18 || age > 60) {
+        result = "You are not eligible.";
+      } else {
+        result = "Please enter a valid age.";
+      }
+
+      document.getElementById("result").innerText = result;
+    }
+  </script>
+</body>
+</html>

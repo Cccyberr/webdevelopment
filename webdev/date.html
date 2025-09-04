@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title style="background-color: ;">JavaScript Date Object</title>
+</head>
+<body>
+  <h2>Date Object Demo</h2>
+  <p id="dateOutput"></p>
+  <script>
+    let now = new Date();
+    let result = "";
+    result += "Today is: " + now.toDateString() + "<br>";
+    result += "Year: " + now.getFullYear() + "<br>";
+    result += "Month (0-11): " + now.getMonth() + "<br>";
+    result += "Date: " + now.getDate() + "<br>";
+    result += "Day (0=Sun): " + now.getDay() + "<br>";
+    result += "Time: " + now.getHours() + ":" + now.getMinutes();
+    document.getElementById("dateOutput").innerHTML = result;
+</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Array Methods Example</title>
+</head>
+<body>
+  <i><h1 style="background-color: pink">Array Methods: push, pop, length, forEach</h1></i>
+
+  <button onclick="addFruit()">Add Fruit (push)</button><br><br>
+  <button onclick="removeFruit()">Remove Last Fruit (pop)</button><br><br>
+  <button onclick="showFruits()">Show Fruits (forEach)</button>
+ <i><b> <p>Total Fruits: <span id="fruitCount">0</span></p></b></i>
+  <ul id="fruitList"></ul>
+  <script>
+    // Step 1: Creatn array
+    let fruits = ["Apple", "Banana", "Mango","Grapes"];
+    // Step 2: Add a new fruit to the array using push()
+    function addFruit() {
+      fruits.push("Orange");
+      alert("Orange added!");
+      updateCount();
+    }
+    // Step 3: Remove the last fruit using pop()
+    function removeFruit() {
+      if (fruits.length > 0) {
+        let removed = fruits.pop();
+        alert(removed + " removed!");
+      } else {
+        alert("No fruits left to remove!");
+      }
+      updateCount();
+    }
+    // Step 4: Display all fruits using forEach()
+    function showFruits() {
+      let list = document.getElementById("fruitList");
+      list.innerHTML = ""; // Clear previous list
+
+      fruits.forEach(function(fruit) {
+        let li = document.createElement("li");
+        li.innerText = fruit;
+        list.appendChild(li);
+      });
+    }
+    // Step 5: Update total count using length
+    function updateCount() {
+      document.getElementById("fruitCount").innerText = fruits.length;
+    }
+    // Initialize count on load
+    updateCount();
+  </script>
+</body>
+</html>
